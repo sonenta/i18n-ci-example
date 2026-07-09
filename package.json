@@ -1,0 +1,13 @@
+{
+  "name": "sonenta-i18n-ci-example",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Example project for the Sonenta i18n CI check (sonenta ci + GitHub Action).",
+  "license": "MIT",
+  "dependencies": {
+    "i18next": "^23.11.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "react-i18next": "^14.1.0"
+  }
+}
