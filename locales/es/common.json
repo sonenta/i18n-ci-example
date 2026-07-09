@@ -1,1 +1,1 @@
-{"email":"Correo","signIn":"Entrar","greeting":"Hola {{name}}"}
+{"email":"Correo","signIn":"Entrar","greeting":"Hola {{name}}","welcome":"Bienvenido de nuevo, {{user}}"}
