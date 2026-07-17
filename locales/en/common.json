@@ -1,1 +1,8 @@
-{"email":"Email","signIn":"Sign in","greeting":"Hello {{name}}"}
+{
+  "email": "Email",
+  "signIn": "Sign in",
+  "greeting": "Hello {{name}}",
+  "common": {
+    "title": "Welcome"
+  }
+}
