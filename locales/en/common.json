@@ -3,6 +3,7 @@
   "signIn": "Sign in",
   "greeting": "Hello {{name}}",
   "logout": "Log out",
+  "settings": "Settings",
   "common": {
     "title": "Welcome"
   }
